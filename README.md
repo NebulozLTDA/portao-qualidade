@@ -160,8 +160,9 @@ em 96% das vezes, e as abaixo dele, em 39%.
 
 ## Limites conhecidos
 
-- **A action só foi testada com um projeto de exemplo**, a cada envio para este repositório. Ainda não barrou um pull request
-  de verdade.
+- **A action só barrou pioras de propósito:** o projeto de exemplo, a cada envio para este repositório, e um
+  [pull request de teste no Auditor](https://github.com/NebulozLTDA/auditor-atendimento/pull/2). Ainda não pegou uma piora
+  acidental.
 - **Custo não foi medido.** Entra como qualquer métrica com `melhor = "menor"`, mas os dois projetos rodam sem API paga.
 - **Conjunto pequeno não faz milagre.** Com 30 grupos, metade das quedas de 2 a 5 pontos passa. O portão avisa.
 - **As sabotagens são de regra e de busca, não de LLM.** Trocar um prompt muda muitos casos de uma vez, para os dois lados,

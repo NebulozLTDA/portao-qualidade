@@ -5,7 +5,7 @@ import re
 
 from .veredito import Linha, Veredito
 
-_ROTULO = {"piorou": "❌ piorou", "duvida": "⚠️ caiu, sem prova", "passou": "✅ passou"}
+_ROTULO = {"piorou": "❌ piorou", "duvida": "⚠️ piorou, sem prova", "passou": "✅ passou"}
 _MOSTRAR = 15
 
 
@@ -57,9 +57,9 @@ def markdown(v: Veredito) -> str:
     elif ruins:
         titulo = "❌ Bloqueado: piorou em " + ", ".join(x.metrica.nome for x in ruins)
     elif duvidas and v.bloqueia:
-        titulo = "❌ Bloqueado na dúvida: caiu em " + ", ".join(x.metrica.nome for x in duvidas)
+        titulo = "❌ Bloqueado na dúvida: piorou, sem prova, em " + ", ".join(x.metrica.nome for x in duvidas)
     elif duvidas:
-        titulo = "⚠️ Passou com ressalva: caiu em " + ", ".join(x.metrica.nome for x in duvidas) + ", mas pode ser acaso"
+        titulo = "⚠️ Passou com ressalva: piorou em " + ", ".join(x.metrica.nome for x in duvidas) + ", mas pode ser acaso"
     else:
         titulo = "✅ Passou"
     partes = [f"## {titulo}"]

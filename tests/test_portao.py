@@ -41,6 +41,10 @@ def test_sorteio_bate_com_a_binomial():
     assert acaso(somas, SORTEIO) == pytest.approx(certo, abs=0.01)
 
 
+def test_oito_voltas_toleram_uma_invertida():
+    assert acaso(np.array([1.0] * 7 + [-1.0]), SORTEIO) == 9 / 256
+
+
 def test_dez_erros_num_grupo_so_valem_como_um():
     perdas = np.array([1.0] * 10 + [0.0] * 90)
     juntos, separados = np.repeat(np.arange(10), 10), np.arange(100)

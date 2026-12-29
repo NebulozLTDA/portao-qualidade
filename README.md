@@ -59,6 +59,8 @@ Repetir e parear não bastam, porque o engasgo da máquina atrasa todos os casos
 tempo, a piora também precisa se repetir nas 5 voltas. Se a mudança for inofensiva, isso acontece por acaso 1 vez em 32.
 A regra nasceu dessa conta, depois que duas tentativas minhas de ajuste falharam em gravações novas.
 
+Se a máquina for muito ocupada, uma volta invertida entre 5 já derruba a prova. Suba para `voltas = 8`, que tolera uma.
+
 Com a máquina livre, nenhum dos três bloqueou o mesmo código, e todos pegaram os 20%. São 81 tentativas na ocupada e 27
 na livre, tiradas de janelas que se sobrepõem, então leia as taxas como ordem de grandeza.
 

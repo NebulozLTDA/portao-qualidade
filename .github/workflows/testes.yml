@@ -15,3 +15,42 @@ jobs:
       - run: uv run ruff check .
       - run: uv run ruff format --check .
       - run: uv run pytest -q
+
+  # A action de verdade, num projeto de exemplo: a mudança inofensiva passa e a ruim é bloqueada
+  action:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: portao
+      - id: exemplo
+        run: |
+          git init -q -b main .
+          echo portao/ > .git/info/exclude
+          git config user.name teste
+          git config user.email teste@example.com
+          cat > avalia.py <<'EOF'
+          import json, sys
+          from produto import responder
+          with open(sys.argv[1], "w") as saida:
+              for i in range(60):
+                  saida.write(json.dumps({"caso": i, "acerto": int(responder(i) == i * 2)}) + "\n")
+          EOF
+          printf 'comando = "python3 avalia.py {saida}"\n[metricas.acerto]\nmargem = 0.01\n' > portao.toml
+          printf 'def responder(i):\n    return i * 2\n' > produto.py
+          git add avalia.py portao.toml produto.py
+          git commit -qm base
+          echo "base=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          printf 'def responder(i):\n    return i + i\n' > produto.py
+      - uses: ./portao
+        with:
+          base: ${{ steps.exemplo.outputs.base }}
+      - run: printf 'def responder(i):\n    return i * 2 if i %% 5 else 1\n' > produto.py
+      - id: ruim
+        continue-on-error: true
+        uses: ./portao
+        with:
+          base: ${{ steps.exemplo.outputs.base }}
+      - run: test "$RESULTADO" = failure
+        env:
+          RESULTADO: ${{ steps.ruim.outcome }}

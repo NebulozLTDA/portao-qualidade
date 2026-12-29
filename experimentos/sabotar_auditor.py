@@ -10,10 +10,9 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, "evals")
+import dados
 from auditor import itens, regras
 from auditor.itens import ITENS
-
-import dados
 
 LIGACOES = [m["id"] for m in dados.manifesto(None)]
 REAIS = dados.rotulos("dev") | dados.rotulos("teste")

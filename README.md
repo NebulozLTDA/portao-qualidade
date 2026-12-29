@@ -25,7 +25,8 @@ Porque a nota de um sistema de IA balança sozinha. Medi isso com 113 versões s
 transcrição humana pela automática, estraguei a busca. Como sei quanto cada sabotagem piora de verdade, dá para contar
 quantas vezes cada portão erra.
 
-Avaliação com 60 grupos (ligações ou editais):
+Avaliação com 60 grupos (ligações ou editais). Das 113 sabotagens, 23 não mudaram caso nenhum e ficaram fora. As faixas de
+queda têm 10, 13 e 4 sabotagens:
 
 | Portão | Bloqueia mudança inofensiva | Pega queda de 1 a 2 pontos | de 2 a 5 | de 5 a 10 |
 |---|---|---|---|---|
@@ -34,7 +35,7 @@ Avaliação com 60 grupos (ligações ou editais):
 | Teste estatístico sem parear | 1,1% | 1,5% | 24,2% | 56,8% |
 | **Este portão** | **1,2%** | **47,2%** | **83,7%** | **96,6%** |
 
-- **"Qualquer queda" trava uma em cada três mudanças que não pioram nada.** Em uma semana o time aprende a ignorar o aviso.
+- **"Qualquer queda" trava uma em cada três mudanças que não pioram nada.**
 - **O teste que compara só as duas notas quase não vê queda pequena.** Ele joga fora a informação de que os casos são os
   mesmos.
 - **"Queda de 2 pontos" parece bom e tem um defeito escondido:** com 240 grupos, pega 21,5% das quedas de 1 a 2 pontos,
@@ -159,6 +160,8 @@ em 96% das vezes, e as abaixo dele, em 39%.
 
 ## Limites conhecidos
 
+- **A action ainda não rodou no GitHub.** O comando que ela chama foi testado localmente, em clones com git de verdade.
+- **Custo não foi medido.** Entra como qualquer métrica com `melhor = "menor"`, mas os dois projetos rodam sem API paga.
 - **Conjunto pequeno não faz milagre.** Com 30 grupos, metade das quedas de 2 a 5 pontos passa. O portão avisa.
 - **As sabotagens são de regra e de busca, não de LLM.** Trocar um prompt muda muitos casos de uma vez, para os dois lados,
   que é a situação mais difícil. Só 12 das sabotagens chegam perto disso.

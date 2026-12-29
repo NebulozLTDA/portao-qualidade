@@ -1,0 +1,14 @@
+name: Portão de Qualidade
+description: Roda a avaliação do projeto na base e na mudança, compara caso a caso e falha se piorou.
+inputs:
+  base:
+    description: Commit de comparação. Em pull request, já vem preenchido.
+    default: ${{ github.event.pull_request.base.sha }}
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        # Por variável, nunca dentro do comando: texto de fora não pode virar código
+        BASE: ${{ inputs.base }}
+      run: pipx run --spec "$GITHUB_ACTION_PATH" portao rodar --base "$BASE" --resumo "$GITHUB_STEP_SUMMARY"

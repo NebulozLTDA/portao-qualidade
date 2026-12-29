@@ -1,0 +1,29 @@
+[project]
+name = "portao-qualidade"
+version = "0.1.0"
+description = "Barra a mudança que piora um sistema de IA, comparando as duas versões caso a caso."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2"]
+
+[project.scripts]
+portao = "portao.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11,<0.12"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "portao"
+
+[tool.ruff]
+line-length = 128
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+pythonpath = ["experimentos"]
+
+[dependency-groups]
+dev = ["pytest>=9", "ruff>=0.17"]

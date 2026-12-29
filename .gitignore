@@ -1,0 +1,9 @@
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+.venv
+
+# Matrizes de casos, refeitas por experimentos/sabotagens.py
+dados/

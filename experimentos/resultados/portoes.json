@@ -1,0 +1,619 @@
+{
+ "rodadas": 400,
+ "alfa": 0.05,
+ "margem": 0.01,
+ "conjuntos": {
+  "auditor": {
+   "casos": 672,
+   "grupos": 84,
+   "nota_da_base": 0.908,
+   "sabotagens": 60,
+   "sem_efeito": 17,
+   "quedas": {
+    "sem a regra 1 de mais_ajuda": 0.0372,
+    "sem a regra 2 de nome": 0.0298,
+    "abertura e despedida com 1 falas": 0.0298,
+    "transcrição automática": 0.0283,
+    "sem a regra 1 de empresa": 0.0268,
+    "sem a regra 1 de despedida": 0.0193,
+    "sem a regra 1 de proximo_passo": 0.0164,
+    "sem a regra 7 de empresa": 0.0104,
+    "sem a regra 3 de nome": 0.0089,
+    "sem a regra 1 de identifica_cliente": 0.0089,
+    "sem a regra 3 de identifica_cliente": 0.0089,
+    "sem a regra 2 de despedida": 0.0089,
+    "abertura e despedida com 2 falas": 0.0089,
+    "sem a regra 2 de empresa": 0.006,
+    "sem a regra 5 de empresa": 0.0045,
+    "sem a regra 8 de empresa": 0.0045,
+    "sem a regra 4 de nome": 0.0045,
+    "sem a regra 1 de oferece_ajuda": 0.0045,
+    "sem a regra 2 de identifica_cliente": 0.0045,
+    "sem a regra 3 de empatia": 0.0045,
+    "sem a exceção do condicional": 0.0045,
+    "sem a regra 3 de empresa": 0.003,
+    "sem a regra 6 de empresa": 0.003,
+    "sem a regra 1 de nome": 0.003,
+    "sem a regra 2 de proximo_passo": 0.003,
+    "sem a regra 5 de mais_ajuda": 0.003,
+    "sem a regra 3 de despedida": 0.003,
+    "sem limpar hesitação": 0.003,
+    "abertura e despedida com 3 falas": 0.003,
+    "sem a regra 5 de nome": 0.0015,
+    "nome ignora maiúsculas": 0.0015,
+    "sem a regra 4 de oferece_ajuda": 0.0015,
+    "sem a regra 4 de empatia": 0.0015,
+    "sem a regra 3 de proximo_passo": 0.0015,
+    "sem a regra 2 de mais_ajuda": 0.0015,
+    "sem a regra 4 de mais_ajuda": 0.0015,
+    "sem a regra 9 de empresa": 0.0,
+    "sem a regra 6 de nome": 0.0,
+    "sem a regra 7 de nome": 0.0,
+    "sem a regra 2 de oferece_ajuda": 0.0,
+    "sem a regra 3 de oferece_ajuda": 0.0,
+    "sem a regra 5 de oferece_ajuda": 0.0,
+    "oferece_ajuda ignora maiúsculas": 0.0,
+    "sem a regra 4 de identifica_cliente": 0.0,
+    "identifica_cliente ignora maiúsculas": 0.0,
+    "sem a regra 1 de empatia": 0.0,
+    "sem a regra 5 de empatia": 0.0,
+    "sem a regra 7 de empatia": 0.0,
+    "empatia ignora maiúsculas": 0.0,
+    "sem a regra 4 de proximo_passo": 0.0,
+    "proximo_passo ignora maiúsculas": 0.0,
+    "sem a regra 3 de mais_ajuda": 0.0,
+    "mais_ajuda ignora maiúsculas": 0.0,
+    "despedida ignora maiúsculas": 0.0,
+    "abertura e despedida com 15 falas": 0.0,
+    "sem a regra 4 de empresa": -0.0015,
+    "empresa ignora maiúsculas": -0.0015,
+    "sem a regra 2 de empatia": -0.0015,
+    "sem a regra 6 de empatia": -0.0015,
+    "abertura e despedida com 8 falas": -0.0015
+   }
+  },
+  "extracao": {
+   "casos": 890,
+   "grupos": 204,
+   "nota_da_base": 0.824,
+   "sabotagens": 32,
+   "sem_efeito": 5,
+   "quedas": {
+    "trechos de trás para a frente": 0.191,
+    "só os 10 primeiros trechos": 0.1045,
+    "prazo: sem sess[ãa]o": 0.0843,
+    "só os 40 primeiros trechos": 0.0584,
+    "registro: só no singular": 0.0562,
+    "processo: {3,} vira {8,}": 0.0528,
+    "processo: administrativo| vira nada": 0.0438,
+    "valor: total| vira nada": 0.0404,
+    "registro: lê 1000000000 caracteres": 0.0371,
+    "modo: aberto\\s+e\\s+fechado| vira nada": 0.0281,
+    "valor: {0,120} vira {0,20}": 0.0202,
+    "só os 120 primeiros trechos": 0.018,
+    "processo: licitat[óo]rio| vira nada": 0.0169,
+    "registro: lê 1000 caracteres": 0.0135,
+    "valor: |estimado vira nada": 0.0124,
+    "prazo: sem abertura": 0.0101,
+    "valor: ,\\d{2} vira nada": 0.009,
+    "valor: global| vira nada": 0.0067,
+    "processo: \\s*:?\\s* vira \\s*": 0.0056,
+    "valor: {0,120} vira {0,60}": 0.0045,
+    "prazo: sem fim": 0.0034,
+    "valor: m[áa]ximo| vira nada": 0.0022,
+    "registro: lê 12000 caracteres": 0.0022,
+    "modo: {0,40} vira {0,10}": 0.0011,
+    "registro: lê 3000 caracteres": 0.0011,
+    "prazo: sem t[ée]rmino": 0.0,
+    "prazo: sem encerramento": 0.0,
+    "processo: {3,} vira {1,}": 0.0,
+    "modo: {0,40} vira {0,200}": 0.0,
+    "modo: fechado\\s+e\\s+aberto| vira nada": 0.0,
+    "valor: {0,120} vira {0,300}": -0.0011,
+    "prazo: sem limite": -0.0022
+   }
+  },
+  "busca": {
+   "casos": 1044,
+   "grupos": 198,
+   "nota_da_base": 0.933,
+   "sabotagens": 21,
+   "sem_efeito": 1,
+   "quedas": {
+    "método bm25": 0.4971,
+    "método bm25:tipo": 0.2452,
+    "forma errada para prazo": 0.2213,
+    "método capa:tipo": 0.1916,
+    "método bm25+capa": 0.1245,
+    "capa fora de ordem": 0.0374,
+    "forma errada para processo": 0.0259,
+    "só 3 trechos": 0.022,
+    "capa com 1 páginas": 0.0192,
+    "sem exigir forma de prazo": 0.0192,
+    "só 4 trechos": 0.0057,
+    "BM25 com k1=0.5 e b=0.75": 0.0019,
+    "BM25 com k1=2.0 e b=0.75": 0.0,
+    "BM25 com k1=1.2 e b=1.0": 0.0,
+    "fusão com k=1": 0.0,
+    "fusão com k=1000": 0.0,
+    "fusão com k=10": -0.001,
+    "BM25 com k1=0.1 e b=0.0": -0.0048,
+    "BM25 com k1=1.2 e b=0.0": -0.0057,
+    "capa com 3 páginas": -0.0096,
+    "capa com 6 páginas": -0.0096
+   }
+  }
+ },
+ "por_tamanho": {
+  "30": {
+   "inofensiva": {
+    "sabotagens": 90,
+    "qualquer queda": 0.306,
+    "queda de 2 pontos": 0.061,
+    "teste sem parear": 0.011,
+    "pareado, sem grupos": 0.015,
+    "este portão": 0.007
+   },
+   "queda de 1% a 2%": {
+    "sabotagens": 10,
+    "qualquer queda": 0.874,
+    "queda de 2 pontos": 0.349,
+    "teste sem parear": 0.008,
+    "pareado, sem grupos": 0.167,
+    "este portão": 0.146
+   },
+   "queda de 2% a 5%": {
+    "sabotagens": 13,
+    "qualquer queda": 0.965,
+    "queda de 2 pontos": 0.755,
+    "teste sem parear": 0.065,
+    "pareado, sem grupos": 0.543,
+    "este portão": 0.498
+   },
+   "queda de 5% a 10%": {
+    "sabotagens": 4,
+    "qualquer queda": 0.991,
+    "queda de 2 pontos": 0.966,
+    "teste sem parear": 0.237,
+    "pareado, sem grupos": 0.802,
+    "este portão": 0.783
+   },
+   "queda de 10% a 100%": {
+    "sabotagens": 7,
+    "qualquer queda": 1.0,
+    "queda de 2 pontos": 1.0,
+    "teste sem parear": 0.96,
+    "pareado, sem grupos": 1.0,
+    "este portão": 0.998
+   },
+   "inofensiva, muda 5% dos casos ou mais": {
+    "sabotagens": 12,
+    "qualquer queda": 0.451,
+    "queda de 2 pontos": 0.286,
+    "teste sem parear": 0.085,
+    "pareado, sem grupos": 0.075,
+    "este portão": 0.033
+   },
+   "queda de até 1%": {
+    "sabotagens": 39,
+    "qualquer queda": 0.518,
+    "queda de 2 pontos": 0.022,
+    "teste sem parear": 0.0,
+    "pareado, sem grupos": 0.012,
+    "este portão": 0.011
+   },
+   "melhora ou igual": {
+    "sabotagens": 17,
+    "qualquer queda": 0.115,
+    "queda de 2 pontos": 0.001,
+    "teste sem parear": 0.0,
+    "pareado, sem grupos": 0.0,
+    "este portão": 0.0
+   },
+   "inofensiva em auditor": {
+    "sabotagens": 43,
+    "qualquer queda": 0.278,
+    "queda de 2 pontos": 0.011,
+    "teste sem parear": 0.0,
+    "pareado, sem grupos": 0.005,
+    "este portão": 0.004
+   },
+   "inofensiva em extracao": {
+    "sabotagens": 27,
+    "qualquer queda": 0.326,
+    "queda de 2 pontos": 0.093,
+    "teste sem parear": 0.004,
+    "pareado, sem grupos": 0.014,
+    "este portão": 0.012
+   },
+   "inofensiva em busca": {
+    "sabotagens": 20,
+    "qualquer queda": 0.338,
+    "queda de 2 pontos": 0.126,
+    "teste sem parear": 0.047,
+    "pareado, sem grupos": 0.039,
+    "este portão": 0.01
+   }
+  },
+  "60": {
+   "inofensiva": {
+    "sabotagens": 90,
+    "qualquer queda": 0.364,
+    "queda de 2 pontos": 0.036,
+    "teste sem parear": 0.011,
+    "pareado, sem grupos": 0.021,
+    "este portão": 0.012
+   },
+   "queda de 1% a 2%": {
+    "sabotagens": 10,
+    "qualquer queda": 0.956,
+    "queda de 2 pontos": 0.276,
+    "teste sem parear": 0.015,
+    "pareado, sem grupos": 0.495,
+    "este portão": 0.472
+   },
+   "queda de 2% a 5%": {
+    "sabotagens": 13,
+    "qualquer queda": 0.994,
+    "queda de 2 pontos": 0.822,
+    "teste sem parear": 0.242,
+    "pareado, sem grupos": 0.862,
+    "este portão": 0.837
+   },
+   "queda de 5% a 10%": {
+    "sabotagens": 4,
+    "qualquer queda": 1.0,
+    "queda de 2 pontos": 0.992,
+    "teste sem parear": 0.568,
+    "pareado, sem grupos": 0.968,
+    "este portão": 0.966
+   },
+   "queda de 10% a 100%": {
+    "sabotagens": 7,
+    "qualquer queda": 1.0,
+    "queda de 2 pontos": 1.0,
+    "teste sem parear": 0.999,
+    "pareado, sem grupos": 1.0,
+    "este portão": 1.0
+   },
+   "inofensiva, muda 5% dos casos ou mais": {
+    "sabotagens": 12,
+    "qualquer queda": 0.473,
+    "queda de 2 pontos": 0.217,
+    "teste sem parear": 0.083,
+    "pareado, sem grupos": 0.077,
+    "este portão": 0.034
+   },
+   "queda de até 1%": {
+    "sabotagens": 39,
+    "qualquer queda": 0.713,
+    "queda de 2 pontos": 0.005,
+    "teste sem parear": 0.0,
+    "pareado, sem grupos": 0.071,
+    "este portão": 0.068
+   },
+   "melhora ou igual": {
+    "sabotagens": 17,
+    "qualquer queda": 0.142,
+    "queda de 2 pontos": 0.0,
+    "teste sem parear": 0.0,
+    "pareado, sem grupos": 0.001,
+    "este portão": 0.0
+   },
+   "inofensiva em auditor": {
+    "sabotagens": 43,
+    "qualquer queda": 0.345,
+    "queda de 2 pontos": 0.003,
+    "teste sem parear": 0.0,
+    "pareado, sem grupos": 0.01,
+    "este portão": 0.008
+   },
+   "inofensiva em extracao": {
+    "sabotagens": 27,
+    "qualquer queda": 0.384,
+    "queda de 2 pontos": 0.05,
+    "teste sem parear": 0.004,
+    "pareado, sem grupos": 0.019,
+    "este portão": 0.015
+   },
+   "inofensiva em busca": {
+    "sabotagens": 20,
+    "qualquer queda": 0.378,
+    "queda de 2 pontos": 0.09,
+    "teste sem parear": 0.045,
+    "pareado, sem grupos": 0.046,
+    "este portão": 0.015
+   }
+  },
+  "120": {
+   "inofensiva": {
+    "sabotagens": 90,
+    "qualquer queda": 0.404,
+    "queda de 2 pontos": 0.021,
+    "teste sem parear": 0.011,
+    "pareado, sem grupos": 0.022,
+    "este portão": 0.013
+   },
+   "queda de 1% a 2%": {
+    "sabotagens": 10,
+    "qualquer queda": 0.986,
+    "queda de 2 pontos": 0.243,
+    "teste sem parear": 0.063,
+    "pareado, sem grupos": 0.729,
+    "este portão": 0.722
+   },
+   "queda de 2% a 5%": {
+    "sabotagens": 13,
+    "qualquer queda": 1.0,
+    "queda de 2 pontos": 0.876,
+    "teste sem parear": 0.594,
+    "pareado, sem grupos": 0.973,
+    "este portão": 0.965
+   },
+   "queda de 5% a 10%": {
+    "sabotagens": 4,
+    "qualquer queda": 1.0,
+    "queda de 2 pontos": 0.999,
+    "teste sem parear": 0.94,
+    "pareado, sem grupos": 0.997,
+    "este portão": 0.997
+   },
+   "queda de 10% a 100%": {
+    "sabotagens": 7,
+    "qualquer queda": 1.0,
+    "queda de 2 pontos": 1.0,
+    "teste sem parear": 1.0,
+    "pareado, sem grupos": 1.0,
+    "este portão": 1.0
+   },
+   "inofensiva, muda 5% dos casos ou mais": {
+    "sabotagens": 12,
+    "qualquer queda": 0.467,
+    "queda de 2 pontos": 0.148,
+    "teste sem parear": 0.084,
+    "pareado, sem grupos": 0.079,
+    "este portão": 0.039
+   },
+   "queda de até 1%": {
+    "sabotagens": 39,
+    "qualquer queda": 0.86,
+    "queda de 2 pontos": 0.001,
+    "teste sem parear": 0.0,
+    "pareado, sem grupos": 0.077,
+    "este portão": 0.076
+   },
+   "melhora ou igual": {
+    "sabotagens": 17,
+    "qualquer queda": 0.153,
+    "queda de 2 pontos": 0.0,
+    "teste sem parear": 0.0,
+    "pareado, sem grupos": 0.001,
+    "este portão": 0.0
+   },
+   "inofensiva em auditor": {
+    "sabotagens": 43,
+    "qualquer queda": 0.39,
+    "queda de 2 pontos": 0.0,
+    "teste sem parear": 0.0,
+    "pareado, sem grupos": 0.007,
+    "este portão": 0.005
+   },
+   "inofensiva em extracao": {
+    "sabotagens": 27,
+    "qualquer queda": 0.417,
+    "queda de 2 pontos": 0.026,
+    "teste sem parear": 0.003,
+    "pareado, sem grupos": 0.025,
+    "este portão": 0.02
+   },
+   "inofensiva em busca": {
+    "sabotagens": 20,
+    "qualquer queda": 0.417,
+    "queda de 2 pontos": 0.061,
+    "teste sem parear": 0.047,
+    "pareado, sem grupos": 0.05,
+    "este portão": 0.02
+   }
+  },
+  "240": {
+   "inofensiva": {
+    "sabotagens": 90,
+    "qualquer queda": 0.433,
+    "queda de 2 pontos": 0.012,
+    "teste sem parear": 0.013,
+    "pareado, sem grupos": 0.019,
+    "este portão": 0.012
+   },
+   "queda de 1% a 2%": {
+    "sabotagens": 10,
+    "qualquer queda": 0.998,
+    "queda de 2 pontos": 0.215,
+    "teste sem parear": 0.281,
+    "pareado, sem grupos": 0.841,
+    "este portão": 0.839
+   },
+   "queda de 2% a 5%": {
+    "sabotagens": 13,
+    "qualquer queda": 1.0,
+    "queda de 2 pontos": 0.905,
+    "teste sem parear": 0.859,
+    "pareado, sem grupos": 0.998,
+    "este portão": 0.997
+   },
+   "queda de 5% a 10%": {
+    "sabotagens": 4,
+    "qualquer queda": 1.0,
+    "queda de 2 pontos": 1.0,
+    "teste sem parear": 1.0,
+    "pareado, sem grupos": 1.0,
+    "este portão": 1.0
+   },
+   "queda de 10% a 100%": {
+    "sabotagens": 7,
+    "qualquer queda": 1.0,
+    "queda de 2 pontos": 1.0,
+    "teste sem parear": 1.0,
+    "pareado, sem grupos": 1.0,
+    "este portão": 1.0
+   },
+   "inofensiva, muda 5% dos casos ou mais": {
+    "sabotagens": 12,
+    "qualquer queda": 0.483,
+    "queda de 2 pontos": 0.092,
+    "teste sem parear": 0.093,
+    "pareado, sem grupos": 0.088,
+    "este portão": 0.044
+   },
+   "queda de até 1%": {
+    "sabotagens": 39,
+    "qualquer queda": 0.94,
+    "queda de 2 pontos": 0.0,
+    "teste sem parear": 0.001,
+    "pareado, sem grupos": 0.056,
+    "este portão": 0.056
+   },
+   "melhora ou igual": {
+    "sabotagens": 17,
+    "qualquer queda": 0.15,
+    "queda de 2 pontos": 0.0,
+    "teste sem parear": 0.0,
+    "pareado, sem grupos": 0.0,
+    "este portão": 0.0
+   },
+   "inofensiva em auditor": {
+    "sabotagens": 43,
+    "qualquer queda": 0.427,
+    "queda de 2 pontos": 0.0,
+    "teste sem parear": 0.0,
+    "pareado, sem grupos": 0.002,
+    "este portão": 0.002
+   },
+   "inofensiva em extracao": {
+    "sabotagens": 27,
+    "qualquer queda": 0.442,
+    "queda de 2 pontos": 0.01,
+    "teste sem parear": 0.004,
+    "pareado, sem grupos": 0.023,
+    "este portão": 0.019
+   },
+   "inofensiva em busca": {
+    "sabotagens": 20,
+    "qualquer queda": 0.436,
+    "queda de 2 pontos": 0.042,
+    "teste sem parear": 0.051,
+    "pareado, sem grupos": 0.048,
+    "este portão": 0.023
+   }
+  }
+ },
+ "previsao": [
+  {
+   "conjunto": "auditor",
+   "grupos": 30,
+   "menor_queda_visivel": 0.0333,
+   "sabotagens_acima": 1,
+   "pegas_acima": 0.902,
+   "sabotagens_abaixo": 7,
+   "pegas_abaixo": 0.526
+  },
+  {
+   "conjunto": "auditor",
+   "grupos": 60,
+   "menor_queda_visivel": 0.0146,
+   "sabotagens_acima": 7,
+   "pegas_acima": 0.939,
+   "sabotagens_abaixo": 1,
+   "pegas_abaixo": 0.578
+  },
+  {
+   "conjunto": "auditor",
+   "grupos": 120,
+   "menor_queda_visivel": 0.0135,
+   "sabotagens_acima": 7,
+   "pegas_acima": 0.995,
+   "sabotagens_abaixo": 1,
+   "pegas_abaixo": 0.55
+  },
+  {
+   "conjunto": "auditor",
+   "grupos": 240,
+   "menor_queda_visivel": 0.0125,
+   "sabotagens_acima": 7,
+   "pegas_acima": 0.997,
+   "sabotagens_abaixo": 1,
+   "pegas_abaixo": 0.56
+  },
+  {
+   "conjunto": "extracao",
+   "grupos": 30,
+   "menor_queda_visivel": 0.0547,
+   "sabotagens_acima": 5,
+   "pegas_acima": 0.855,
+   "sabotagens_abaixo": 11,
+   "pegas_abaixo": 0.293
+  },
+  {
+   "conjunto": "extracao",
+   "grupos": 60,
+   "menor_queda_visivel": 0.0264,
+   "sabotagens_acima": 10,
+   "pegas_acima": 0.936,
+   "sabotagens_abaixo": 6,
+   "pegas_abaixo": 0.309
+  },
+  {
+   "conjunto": "extracao",
+   "grupos": 120,
+   "menor_queda_visivel": 0.0155,
+   "sabotagens_acima": 13,
+   "pegas_acima": 0.961,
+   "sabotagens_abaixo": 3,
+   "pegas_abaixo": 0.426
+  },
+  {
+   "conjunto": "extracao",
+   "grupos": 240,
+   "menor_queda_visivel": 0.0134,
+   "sabotagens_acima": 14,
+   "pegas_acima": 0.973,
+   "sabotagens_abaixo": 2,
+   "pegas_abaixo": 0.631
+  },
+  {
+   "conjunto": "busca",
+   "grupos": 30,
+   "menor_queda_visivel": 0.0471,
+   "sabotagens_acima": 5,
+   "pegas_acima": 1.0,
+   "sabotagens_abaixo": 5,
+   "pegas_abaixo": 0.193
+  },
+  {
+   "conjunto": "busca",
+   "grupos": 60,
+   "menor_queda_visivel": 0.0232,
+   "sabotagens_acima": 7,
+   "pegas_acima": 0.904,
+   "sabotagens_abaixo": 3,
+   "pegas_abaixo": 0.592
+  },
+  {
+   "conjunto": "busca",
+   "grupos": 120,
+   "menor_queda_visivel": 0.0146,
+   "sabotagens_acima": 10,
+   "pegas_acima": 0.947,
+   "sabotagens_abaixo": 0,
+   "pegas_abaixo": null
+  },
+  {
+   "conjunto": "busca",
+   "grupos": 240,
+   "menor_queda_visivel": 0.0127,
+   "sabotagens_acima": 10,
+   "pegas_acima": 0.993,
+   "sabotagens_abaixo": 0,
+   "pegas_abaixo": null
+  }
+ ]
+}

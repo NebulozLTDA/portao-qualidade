@@ -1,5 +1,7 @@
 # Portão de Qualidade
 
+[English](README.en.md)
+
 Barra a mudança que piora um sistema de IA. Roda a avaliação na versão atual e na nova, compara **caso a caso** e só
 bloqueia quando a piora passa da margem e não parece acaso.
 

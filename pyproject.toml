@@ -3,6 +3,8 @@ name = "portao-qualidade"
 version = "0.1.0"
 description = "Barra a mudança que piora um sistema de IA, comparando as duas versões caso a caso."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = ["numpy>=2"]
 

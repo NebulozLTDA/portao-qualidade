@@ -185,3 +185,7 @@ uv run python experimentos/latencia.py
 
 The last two read `dados/`, which stays out of git. `experimentos/sabotar_auditor.py`, `sabotar_radar.py` and
 `cronometrar_radar.py` generate those files inside the other projects. The measured numbers are in `experimentos/resultados/`.
+
+## License
+
+[MIT](LICENSE).

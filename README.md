@@ -98,7 +98,7 @@ Sem métrica de tempo, apague `voltas`: uma basta, e a avaliação roda duas vez
 **3. Rode antes de abrir o pull request**, com o que ainda nem foi commitado:
 
 ```bash
-uvx --from git+https://github.com/NebulozLTDA/portao-qualidade portao rodar --base origin/main
+uvx --from git+https://github.com/NebulozLTDA/portao-qualidade@v1 portao rodar --base origin/main
 ```
 
 **4. Ou em todo pull request:**
@@ -115,10 +115,13 @@ jobs:
         with:
           fetch-depth: 0
       - uses: astral-sh/setup-uv@v7
-      - uses: NebulozLTDA/portao-qualidade@main
+      - uses: NebulozLTDA/portao-qualidade@v1
 ```
 
 O job falha quando o portão bloqueia. Para impedir o merge, marque-o como obrigatório nas regras da branch.
+
+`v1` recebe correções, mas não muda o `portao.toml`, o formato dos casos nem os códigos de saída. Mudança nisso sai como `v2`.
+Se nem correção puder entrar sem aviso, troque `v1` pelo código de um commit.
 
 Já tem os dois arquivos de casos? `portao comparar base.jsonl nova.jsonl`. Sai com 0 se passa, 1 se bloqueia e 2 se não deu
 para decidir.

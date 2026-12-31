@@ -99,7 +99,7 @@ With no time metric, delete `voltas`: one round is enough, and the evaluation ru
 **3. Run it before opening the pull request**, including what you haven't committed yet:
 
 ```bash
-uvx --from git+https://github.com/NebulozLTDA/portao-qualidade portao rodar --base origin/main
+uvx --from git+https://github.com/NebulozLTDA/portao-qualidade@v1 portao rodar --base origin/main
 ```
 
 **4. Or on every pull request:**
@@ -116,10 +116,13 @@ jobs:
         with:
           fetch-depth: 0
       - uses: astral-sh/setup-uv@v7
-      - uses: NebulozLTDA/portao-qualidade@main
+      - uses: NebulozLTDA/portao-qualidade@v1
 ```
 
 The job fails when the gate blocks. To prevent the merge, mark it as required in the branch rules.
+
+`v1` gets fixes, but `portao.toml`, the case format and the exit codes stay the same. A change to those ships as `v2`. If not
+even a fix may arrive unannounced, use a commit hash instead of `v1`.
 
 Already have the two case files? `portao comparar base.jsonl nova.jsonl`. It exits with 0 if it passes, 1 if it blocks and 2 if it
 couldn't decide.

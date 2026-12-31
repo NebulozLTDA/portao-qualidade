@@ -1,6 +1,6 @@
 [project]
 name = "portao-qualidade"
-version = "0.1.0"
+version = "1.0.0"
 description = "Barra a mudança que piora um sistema de IA, comparando as duas versões caso a caso."
 readme = "README.md"
 license = "MIT"
